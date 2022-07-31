@@ -178,3 +178,14 @@ models:
 | set-fire | If the TNT should fire the region it exploded | true |
 | break-blocks | If the TNT should break blocks | true |
 | power | The TNT power | 30 |
+<br>
+<br>
+
+# Universal config options
+## Vector
+| Config | Description | Example value |
+|--|--|--|
+| == | It MUST be `Vector` | Vector |
+| x | The x axis. MUST have floating point | 0.0 |
+| y | The y axis. MUST have floating point | 0.0 |
+| z | The z axis. MUST have floating point | 0.0 |
