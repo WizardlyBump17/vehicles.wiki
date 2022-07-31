@@ -132,19 +132,20 @@ models:
 
 # Config details
 ## Universal configs
+
 | Config | Description | Example value |
 |--|--|--|
 | == | The vehicle type. Available types (without addons) are: `car` `motorcycle` `airplane` `military-airplane` | car |
 | name | The vehicle name. Used in commands and messages | Car |
 | max-speed | The max speed of the vehicle | 1 |
-| acceleration | Data about how much the vehicle will accelerate based on the speed. | `0.5: 0.02 #with a speed between 0 and 0.5, the vehicle will accelerate by 0.02`<br>`1.0: 0.04 #with a speed between 0.5 and 1.0 or upper, the vehicle will accelerate by 0.04` |
-| damage | The damage dealt to the entities when they collide with the vehicle | `0.5: 10.0 #with a speed between 0 and 0.5, the entity will take 10 of damage`<br>`1.0: 20.0 #with a speed between 0.5 and 1.0 or upper, the entity will take 20 of damage` |
-| break-force | How much the speed will decrease when the driver breaks | `0.5: 2.0 #with a speed between 0 and 0.5, the speed will decrease like this: speed = speed / 2`<br>`1.0: 4.0 #with a speed between 0.5 and 1.0 or more, the speed will decrease like this: speed = speed / 4` |
+| acceleration | Data about how much the vehicle will accelerate, based on the speed. It is a [Map<Double, Double>](#mapdouble-double) where the key is the current speed and the value is the acceleration | See [Map<Double, Double>](#mapdouble-double) |
+| damage | Data about how much damage the vehicle will do when an entity collides, based on the speed. It is a [Map<Double, Double>](#mapdouble-double) where the key is the current speed and the value is the damage | See [Map<Double, Double>](#mapdouble-double) |
+| break-force| Data about how much the vehicle will reduce its speed, based on the current speed. It is a [Map<Double, Double>](#mapdouble-double) where the key is the current speed and the value is the dividend, so if the value is 2.5 then `newSpeed = currentSpeed / 2.5` | See [Map<Double, Double>](#mapdouble-double) |
 | meg-model | The ModelEngine model name | car |
 | rotation-speed | How fast the vehicle will rotate | 3.0 |
 | jump-height | The maximum blocks the vehicle can jump | 1.5 |
 | damage-delay | The delay in milliseconds between the damage caused to entities when they collide | 1000 |
-| speed-timeout | The time in milliseconds until the vehicle's speed goes to 0. It is based on the last speed update (last time the forward button was released) | 100 |
+| speed-timeout | The time in milliseconds until the vehicle's speed goes to 0. It is based on the last speed update (the last time the forward button was released) | 100 |
 
 ## Specific configs
 
@@ -189,3 +190,11 @@ models:
 | x | The x axis. MUST have floating point | 0.0 |
 | y | The y axis. MUST have floating point | 0.0 |
 | z | The z axis. MUST have floating point | 0.0 |
+
+## Map<Double, Double>
+All numbers must have the floating point.
+| Max value (key) | Description | Example value |
+|--|--|--|
+| 0.5 | Any number between 0.0 and 0.5 | 1.0 |
+| 1.0 | Any number between 0.5 and 1.0 | 2.0 |
+| 1.5 | Any number between 1.0 and 1.5. If no more keys are specified, upper numbers will use this value | 3.0 |
