@@ -1,7 +1,7 @@
 # Commands
 | Usage | Description | Permission |
 |--|--|--|
-| /vehicle give <player: Player> <vehicle: VehicleModel> | Gives an item that can spawn vehicles to the player (test command) | vehicles.admin |
+| /vehicle give <player: [Player](#types)> <vehicle: [VehicleModel](#types)> | Gives an item that can spawn vehicles to the player (test command) | vehicles.admin |
 | /vehicle leave | Leaves the current mounted vehicle | |
 
 # Types
