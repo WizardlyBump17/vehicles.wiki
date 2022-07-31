@@ -152,7 +152,7 @@ models:
 | Config | Description | Example value |
 |--|--|--|
 | break-force | Airplanes can't break. You can add this config but will take no effects |  |
-| pitch | Info about the pitch. See [pitch]() | See [pitch]() |
+| pitch | Info about the pitch. See [pitch](#pitch) | See [pitch](#pitch) |
 #### pitch
 | Config | Description | Example value |
 |--|--|--|
@@ -164,14 +164,14 @@ models:
 ### Military airplanes
 | Config | Description | Example value |
 |--|--|--|
-| tnt | Info about the TNT| See [tnt]() for more info |
+| tnt | Info about the TNT | See [tnt](#tnt) for more info |
 #### tnt
 
 | Config | Description | Example value |
 |--|--|--|
 | fuse-ticks | How many ticks the TNT will take to explode | 80 |
 | use-driver-rotation | If it should use the driver rotation to determine the TNT direction | true |
-| direction | Data about how the direction axis must be multiplied. It is a [Vector]() | See [Vector]() |
+| direction | Data about how the direction axis must be multiplied. It is a [Vector](#Vector) | See [Vector](#Vector) |
 | min-pitch | If `use-driver-rotation` is set to true, this config will limit the min pitch | 0 |
 | max-pitch | If `use-driver-rotation` is set to true, this config will limit the max pitch | 90 |
 | delay | Delay in milliseconds between each TNT | 1000 |
