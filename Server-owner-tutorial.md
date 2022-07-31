@@ -171,7 +171,7 @@ models:
 |--|--|--|
 | fuse-ticks | How many ticks the TNT will take to explode | 80 |
 | use-driver-rotation | If it should use the driver rotation to determine the TNT direction | true |
-| direction | Data about how the direction axis must be multiplied. It is a [Vector](#Vector) | See [Vector](#Vector) |
+| direction | Data about how the direction axis must be multiplied. It is a [Vector](#vector) | See [Vector](#vector) |
 | min-pitch | If `use-driver-rotation` is set to true, this config will limit the min pitch | 0 |
 | max-pitch | If `use-driver-rotation` is set to true, this config will limit the max pitch | 90 |
 | delay | Delay in milliseconds between each TNT | 1000 |
