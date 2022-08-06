@@ -9,4 +9,4 @@
 |--|--|--|
 | String | Strings are a collection of characters. To represent a String, round it with ". If it haves no spaces, you don't need the " | `"I am a String"` `I-dont-have-quotes` |
 | Player | An online Player in the server | WizardlyBump17 |
-| VehicleModel | A valid and loaded vehicle model. Written in the String form | `car 1` `airplane` |
+| VehicleModel | A valid and loaded vehicle model. Written in the String form | `"car 1"` `airplane` |
